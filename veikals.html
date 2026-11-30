@@ -38,7 +38,7 @@
     .shop-badge{display:inline-block;font-size:0.68rem;font-weight:600;text-transform:uppercase;letter-spacing:0.06em;padding:0.2rem 0.65rem;border-radius:100px;margin-bottom:0.5rem;align-self:flex-start}
     .shop-badge--hot{background:rgba(231,76,60,0.1);color:#c0392b}
     .shop-badge--new{background:rgba(44,124,141,0.1);color:var(--accent)}
-    .shop-card-footer{display:flex;align-items:center;justify-content:space-between;gap:0.75rem;margin-top:auto;padding-top:0.75rem;border-top:1px solid var(--border)}
+    .shop-card-footer{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:0.75rem;margin-top:auto;padding-top:0.75rem;border-top:1px solid var(--border)}
     .shop-price{font-family:'Plus Jakarta Sans',sans-serif;font-size:1.1rem;font-weight:700;color:var(--ink)}
     .shop-btn{display:inline-flex;align-items:center;justify-content:center;font-family:'Inter',sans-serif;font-size:0.78rem;font-weight:600;color:#fff;background:var(--accent);padding:0.5rem 1rem;border:none;border-radius:0;cursor:pointer;transition:background 0.25s,transform 0.25s;white-space:nowrap;text-decoration:none}
     .shop-btn:hover{background:var(--accent-hover);transform:translateY(-1px)}
@@ -135,6 +135,9 @@
         </button>
         <button class="shop-tab" role="tab" aria-selected="false" data-tab="speles">
           <svg class="shop-tab-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="12,2 15,9 22,9 16,14 18,21 12,17 6,21 8,14 2,9 9,9"/></svg> Spēles/Aktivitātes
+        </button>
+        <button class="shop-tab" role="tab" aria-selected="false" data-tab="printeri">
+          <svg class="shop-tab-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="1"/><path d="M3 8h18"/><path d="M10 8v5h4V8"/><path d="M7 19h10"/></svg> 3D printeri
         </button>
         <button class="shop-tab" role="tab" aria-selected="false" data-tab="3dprinti">
           <svg class="shop-tab-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"/><polyline points="3.27 6.96 12 12.01 20.73 6.96"/><line x1="12" y1="22.08" x2="12" y2="12"/></svg> 3D printi
@@ -490,6 +493,363 @@
               <div class="shop-card-footer">
                 <span class="shop-price">€34.99</span>
                 <a href="/#pieteikums" class="shop-btn">Skatīt produktu</a>
+              </div>
+            </div>
+          </article>
+
+        </div>
+      </div>
+
+      <!-- === 3D PRINTERI (cenas = bratus.lv) === -->
+      <div class="shop-panel" data-panel="printeri" role="tabpanel">
+        <div class="shop-grid">
+
+          <article class="shop-card">
+            <div class="shop-card-img">
+              <img src="https://cdn.shopify.com/s/files/1/0720/6325/4803/files/200000072769_b_1.jpg?v=1795428580&width=600" alt="BambuLab A1 Mini 3D printeris" loading="lazy">
+            </div>
+            <div class="shop-card-body">
+              <h4>BambuLab A1 Mini</h4>
+              <p>Drukas laukums 180×180×180 mm, 1 sprausla. Drukāšana, 4 krāsu drukāšana.</p>
+              <div class="shop-card-footer">
+                <span class="shop-price">€191.53</span>
+                <a href="https://bratus.lv/products/bambulab-a1-mini-3d-printeris" class="shop-btn">Skatīt produktu</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="shop-card">
+            <div class="shop-card-img">
+              <img src="https://cdn.shopify.com/s/files/1/0720/6325/4803/files/200000072768_b_1.jpg?v=1795428503&width=600" alt="BambuLab A1 3D printeris" loading="lazy">
+            </div>
+            <div class="shop-card-body">
+              <h4>BambuLab A1</h4>
+              <p>Drukas laukums 256×256×256 mm, 1 sprausla. Drukāšana, 4 krāsu drukāšana.</p>
+              <div class="shop-card-footer">
+                <span class="shop-price">€255.73</span>
+                <a href="https://bratus.lv/products/bambulab-a1-3d-printeris" class="shop-btn">Skatīt produktu</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="shop-card">
+            <div class="shop-card-img">
+              <img src="https://cdn.shopify.com/s/files/1/0720/6325/4803/files/200000070851_b_1.jpg?v=1795428583&width=600" alt="BambuLab A1 Mini Combo 3D printeris" loading="lazy">
+            </div>
+            <div class="shop-card-body">
+              <h4>BambuLab A1 Mini Combo</h4>
+              <p>Drukas laukums 180×180×180 mm, 1 sprausla. Drukāšana, 4 krāsu drukāšana.</p>
+              <div class="shop-card-footer">
+                <span class="shop-price">€298.53</span>
+                <a href="https://bratus.lv/products/bambulab-a1-mini-combo-3d-printeris" class="shop-btn">Skatīt produktu</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="shop-card">
+            <div class="shop-card-img">
+              <img src="https://cdn.shopify.com/s/files/1/0720/6325/4803/files/200000071039_b_1.jpg?v=1795428577&width=600" alt="BambuLab A1 Combo 3D printeris" loading="lazy">
+            </div>
+            <div class="shop-card-body">
+              <h4>BambuLab A1 Combo</h4>
+              <p>Drukas laukums 256×256×256 mm, 1 sprausla. Drukāšana, 4 krāsu drukāšana.</p>
+              <div class="shop-card-footer">
+                <span class="shop-price">€362.72</span>
+                <a href="https://bratus.lv/products/bambulab-a1-combo-3d-printeris" class="shop-btn">Skatīt produktu</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="shop-card">
+            <div class="shop-card-img">
+              <img src="https://cdn.shopify.com/s/files/1/0720/6325/4803/files/200000079640_b_1.jpg?v=1795428585&width=600" alt="BambuLab A2L 3D printeris" loading="lazy">
+            </div>
+            <div class="shop-card-body">
+              <h4>BambuLab A2L</h4>
+              <p>Drukas laukums 330×320×325 mm, 1 sprausla. Drukāšana, 4 krāsu drukāšana.</p>
+              <div class="shop-card-footer">
+                <span class="shop-price">€373.43</span>
+                <a href="https://bratus.lv/products/bambulab-a2l-3d-printeris" class="shop-btn">Skatīt produktu</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="shop-card">
+            <div class="shop-card-img">
+              <img src="https://cdn.shopify.com/s/files/1/0720/6325/4803/files/200000069339_b_1.jpg?v=1795428632&width=600" alt="BambuLab P1S 3D printeris" loading="lazy">
+            </div>
+            <div class="shop-card-body">
+              <h4>BambuLab P1S</h4>
+              <p>Drukas laukums 256×256×256 mm, 1 sprausla. Drukāšana, 4 krāsu drukāšana.</p>
+              <div class="shop-card-footer">
+                <span class="shop-price">€373.43</span>
+                <a href="https://bratus.lv/products/bambulab-p1s-3d-printeris" class="shop-btn">Skatīt produktu</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="shop-card">
+            <div class="shop-card-img">
+              <img src="https://cdn.shopify.com/s/files/1/0720/6325/4803/files/200000077519_b_1.jpg?v=1795428638&width=600" alt="BambuLab P2S 3D printeris" loading="lazy">
+            </div>
+            <div class="shop-card-body">
+              <h4>BambuLab P2S</h4>
+              <p>Drukas laukums 256×256×256 mm, 1 sprausla. Drukāšana, daudzkrāsu drukāšana.</p>
+              <div class="shop-card-footer">
+                <span class="shop-price">€480.42</span>
+                <a href="https://bratus.lv/products/bambulab-p2s-3d-printeris" class="shop-btn">Skatīt produktu</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="shop-card">
+            <div class="shop-card-img">
+              <img src="https://cdn.shopify.com/s/files/1/0720/6325/4803/files/200000079639_b_1.jpg?v=1795428587&width=600" alt="BambuLab A2L Combo 3D printeris" loading="lazy">
+            </div>
+            <div class="shop-card-body">
+              <h4>BambuLab A2L Combo</h4>
+              <p>Drukas laukums 330×320×325 mm, 1 sprausla. Drukāšana, 4 krāsu drukāšana.</p>
+              <div class="shop-card-footer">
+                <span class="shop-price">€480.42</span>
+                <a href="https://bratus.lv/products/bambulab-a2l-combo-3d-printeris" class="shop-btn">Skatīt produktu</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="shop-card">
+            <div class="shop-card-img">
+              <img src="https://cdn.shopify.com/s/files/1/0720/6325/4803/files/200000069340_b_1.jpg?v=1795428635&width=600" alt="BambuLab P1S Combo 3D printeris" loading="lazy">
+            </div>
+            <div class="shop-card-body">
+              <h4>BambuLab P1S Combo</h4>
+              <p>Drukas laukums 256×256×256 mm, 1 sprausla. Drukāšana, 4 krāsu drukāšana.</p>
+              <div class="shop-card-footer">
+                <span class="shop-price">€501.83</span>
+                <a href="https://bratus.lv/products/bambulab-p1s-combo-3d-printeris" class="shop-btn">Skatīt produktu</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="shop-card">
+            <div class="shop-card-img">
+              <img src="https://cdn.shopify.com/s/files/1/0720/6325/4803/files/200000079267_b_1.jpg?v=1795428640&width=600" alt="BambuLab X2D 3D printeris" loading="lazy">
+            </div>
+            <div class="shop-card-body">
+              <h4>BambuLab X2D</h4>
+              <p>Drukas laukums 256×256×260 mm, 2 sprauslas. Drukāšana, daudzkrāsu drukāšana.</p>
+              <div class="shop-card-footer">
+                <span class="shop-price">€587.43</span>
+                <a href="https://bratus.lv/products/bambulab-x2d-3d-printeris" class="shop-btn">Skatīt produktu</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="shop-card">
+            <div class="shop-card-img">
+              <img src="https://cdn.shopify.com/s/files/1/0720/6325/4803/files/200000077520_b_1.jpg?v=1795428646&width=600" alt="BambuLab P2S Combo 3D printeris" loading="lazy">
+            </div>
+            <div class="shop-card-body">
+              <h4>BambuLab P2S Combo</h4>
+              <p>Drukas laukums 256×256×256 mm, 1 sprausla. Drukāšana, daudzkrāsu drukāšana.</p>
+              <div class="shop-card-footer">
+                <span class="shop-price">€640.93</span>
+                <a href="https://bratus.lv/products/bambulab-p2s-combo-3d-printeris" class="shop-btn">Skatīt produktu</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="shop-card">
+            <div class="shop-card-img">
+              <img src="https://cdn.shopify.com/s/files/1/0720/6325/4803/files/200000079266_b_1.jpg?v=1795428643&width=600" alt="BambuLab X2D Combo 3D printeris" loading="lazy">
+            </div>
+            <div class="shop-card-body">
+              <h4>BambuLab X2D Combo</h4>
+              <p>Drukas laukums 256×256×260 mm, 2 sprauslas. Drukāšana, daudzkrāsu drukāšana.</p>
+              <div class="shop-card-footer">
+                <span class="shop-price">€801.43</span>
+                <a href="https://bratus.lv/products/bambulab-x2d-combo-3d-printeris" class="shop-btn">Skatīt produktu</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="shop-card">
+            <div class="shop-card-img">
+              <img src="https://cdn.shopify.com/s/files/1/0720/6325/4803/files/200000079004_b_1.jpg?v=1795428616&width=600" alt="BambuLab H2S 3D printeris" loading="lazy">
+            </div>
+            <div class="shop-card-body">
+              <h4>BambuLab H2S</h4>
+              <p>Drukas laukums 340×320×340 mm, 1 sprausla. Drukāšana, Daudzkrāsu drukāšana, lāzergravēšana/griešana.</p>
+              <div class="shop-card-footer">
+                <span class="shop-price">€1068.93</span>
+                <a href="https://bratus.lv/products/bambulab-h2s-3d-printeris" class="shop-btn">Skatīt produktu</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="shop-card">
+            <div class="shop-card-img">
+              <img src="https://cdn.shopify.com/s/files/1/0720/6325/4803/files/200000076845_b_1.jpg?v=1795428619&width=600" alt="BambuLab H2S AMS Combo 3D printeris" loading="lazy">
+            </div>
+            <div class="shop-card-body">
+              <h4>BambuLab H2S AMS Combo</h4>
+              <p>Drukas laukums 340×320×340 mm, 1 sprausla. Drukāšana, Daudzkrāsu drukāšana, lāzergravēšana/griešana.</p>
+              <div class="shop-card-footer">
+                <span class="shop-price">€1229.43</span>
+                <a href="https://bratus.lv/products/bambulab-h2s-ams-combo-3d-printeris" class="shop-btn">Skatīt produktu</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="shop-card">
+            <div class="shop-card-img">
+              <img src="https://cdn.shopify.com/s/files/1/0720/6325/4803/files/200000081571_b_1.jpg?v=1795749739&width=600" alt="BambuLab P3C AMS Combo 3D printeris" loading="lazy">
+            </div>
+            <div class="shop-card-body">
+              <h4>BambuLab P3C AMS Combo</h4>
+              <p>Bambu Lab 3D printeris komplektā ar AMS daudzkrāsu drukai.</p>
+              <div class="shop-card-footer">
+                <span class="shop-price">€1229.43</span>
+                <a href="https://bratus.lv/products/bambulab-p3c-ams-combo-3d-printeris" class="shop-btn">Skatīt produktu</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="shop-card">
+            <div class="shop-card-img">
+              <img src="https://cdn.shopify.com/s/files/1/0720/6325/4803/files/200000074989_b_1.jpg?v=1795428602&width=600" alt="BambuLab H2D 3D printeris" loading="lazy">
+            </div>
+            <div class="shop-card-body">
+              <h4>BambuLab H2D</h4>
+              <p>Drukas laukums 325×320×325 mm, 2 sprauslas. Drukāšana, Divu krāsu drukāšana, Daudzkrāsu drukāšana, lāzergravēšana/griešana.</p>
+              <div class="shop-card-footer">
+                <span class="shop-price">€1496.93</span>
+                <a href="https://bratus.lv/products/bambulab-h2d-3d-printeris" class="shop-btn">Skatīt produktu</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="shop-card">
+            <div class="shop-card-img">
+              <img src="https://cdn.shopify.com/s/files/1/0720/6325/4803/files/200000077265_b_1.jpg?v=1795428621&width=600" alt="BambuLab H2S Full Laser Combo 10W 3D printeris" loading="lazy">
+            </div>
+            <div class="shop-card-body">
+              <h4>BambuLab H2S Full Laser Combo 10W</h4>
+              <p>Drukas laukums 340×320×340 mm, 1 sprausla. Drukāšana, Daudzkrāsu drukāšana, lāzergravēšana/griešana.</p>
+              <div class="shop-card-footer">
+                <span class="shop-price">€1603.93</span>
+                <a href="https://bratus.lv/products/bambulab-h2s-full-laser-combo-10w-3d-printeris" class="shop-btn">Skatīt produktu</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="shop-card">
+            <div class="shop-card-img">
+              <img src="https://cdn.shopify.com/s/files/1/0720/6325/4803/files/200000074990_b_1.jpg?v=1795428605&width=600" alt="BambuLab H2D AMS Combo 3D printeris" loading="lazy">
+            </div>
+            <div class="shop-card-body">
+              <h4>BambuLab H2D AMS Combo</h4>
+              <p>Drukas laukums 325×320×325 mm, 2 sprauslas. Drukāšana, Divu krāsu drukāšana, Daudzkrāsu drukāšana.</p>
+              <div class="shop-card-footer">
+                <span class="shop-price">€1710.93</span>
+                <a href="https://bratus.lv/products/bambulab-h2d-ams-combo-3d-printeris" class="shop-btn">Skatīt produktu</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="shop-card">
+            <div class="shop-card-img">
+              <img src="https://cdn.shopify.com/s/files/1/0720/6325/4803/files/200000078038_b_1.jpg?v=1795428594&width=600" alt="BambuLab H2C AMS Combo 3D printeris" loading="lazy">
+            </div>
+            <div class="shop-card-body">
+              <h4>BambuLab H2C AMS Combo</h4>
+              <p>Drukas laukums 325×320×320 mm, 2 sprauslas. Drukāšana, Divu krāsu drukāšana, Daudzkrāsu drukāšana, lāzergravēšana/griešana.</p>
+              <div class="shop-card-footer">
+                <span class="shop-price">€1924.93</span>
+                <a href="https://bratus.lv/products/bambulab-h2c-ams-combo-3d-printeris" class="shop-btn">Skatīt produktu</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="shop-card">
+            <div class="shop-card-img">
+              <img src="https://cdn.shopify.com/s/files/1/0720/6325/4803/files/200000074991_b_1.jpg?v=1795428608&width=600" alt="BambuLab H2D Full Laser Combo 10W 3D printeris" loading="lazy">
+            </div>
+            <div class="shop-card-body">
+              <h4>BambuLab H2D Full Laser Combo 10W</h4>
+              <p>Drukas laukums 325×320×325 mm, 2 sprauslas. Drukāšana, Divu krāsu drukāšana, Daudzkrāsu drukāšana, lāzergravēšana/griešana.</p>
+              <div class="shop-card-footer">
+                <span class="shop-price">€2085.43</span>
+                <a href="https://bratus.lv/products/bambulab-h2d-full-laser-combo-10w-3d-printeris" class="shop-btn">Skatīt produktu</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="shop-card">
+            <div class="shop-card-img">
+              <img src="https://cdn.shopify.com/s/files/1/0720/6325/4803/files/200000078039_b_1.jpg?v=1795428597&width=600" alt="BambuLab H2C Full Laser Combo 10W 3D printeris" loading="lazy">
+            </div>
+            <div class="shop-card-body">
+              <h4>BambuLab H2C Full Laser Combo 10W</h4>
+              <p>Drukas laukums 325×320×320 mm, 2 sprauslas. Drukāšana, Divu krāsu drukāšana, Daudzkrāsu drukāšana, lāzergravēšana/griešana.</p>
+              <div class="shop-card-footer">
+                <span class="shop-price">€2299.43</span>
+                <a href="https://bratus.lv/products/bambulab-h2c-full-laser-combo-10w-3d-printeris" class="shop-btn">Skatīt produktu</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="shop-card">
+            <div class="shop-card-img">
+              <img src="https://cdn.shopify.com/s/files/1/0720/6325/4803/files/200000074992_b_1.jpg?v=1795428611&width=600" alt="BambuLab H2D Full Laser Combo 40W 3D printeris" loading="lazy">
+            </div>
+            <div class="shop-card-body">
+              <h4>BambuLab H2D Full Laser Combo 40W</h4>
+              <p>Drukas laukums 325×320×325 mm, 2 sprauslas. Drukāšana, Divu krāsu drukāšana, Daudzkrāsu drukāšana, lāzergravēšana/griešana.</p>
+              <div class="shop-card-footer">
+                <span class="shop-price">€2459.93</span>
+                <a href="https://bratus.lv/products/bambulab-h2d-full-laser-combo-40w-3d-printeris" class="shop-btn">Skatīt produktu</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="shop-card">
+            <div class="shop-card-img">
+              <img src="https://cdn.shopify.com/s/files/1/0720/6325/4803/files/200000081073_b_1.jpg?v=1795428624&width=600" alt="BambuLab H3C AMS Combo 3D printeris" loading="lazy">
+            </div>
+            <div class="shop-card-body">
+              <h4>BambuLab H3C AMS Combo</h4>
+              <p>Bambu Lab H3C ir jaunās paaudzes profesionāls FDM/FFF 3D printeris, kas izstrādāts ātrai un precīzai daudzkrāsu un vairāku materiālu 3D drukai.</p>
+              <div class="shop-card-footer">
+                <span class="shop-price">€2673.93</span>
+                <a href="https://bratus.lv/products/bambulab-h3c-ams-combo-3d-printeris" class="shop-btn">Skatīt produktu</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="shop-card">
+            <div class="shop-card-img">
+              <img src="https://cdn.shopify.com/s/files/1/0720/6325/4803/files/200000078040_b_1.jpg?v=1795428600&width=600" alt="BambuLab H2C Full Laser Combo 40W 3D printeris" loading="lazy">
+            </div>
+            <div class="shop-card-body">
+              <h4>BambuLab H2C Full Laser Combo 40W</h4>
+              <p>Drukas laukums 325×320×320 mm, 2 sprauslas. Drukāšana, Divu krāsu drukāšana, Daudzkrāsu drukāšana, lāzergravēšana/griešana.</p>
+              <div class="shop-card-footer">
+                <span class="shop-price">€2673.93</span>
+                <a href="https://bratus.lv/products/bambulab-h2c-full-laser-combo-40w-3d-printeris" class="shop-btn">Skatīt produktu</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="shop-card">
+            <div class="shop-card-img">
+              <img src="https://cdn.shopify.com/s/files/1/0720/6325/4803/files/200000077073_b_1.jpg?v=1795428613&width=600" alt="BambuLab H2D Pro AMS Combo 3D printeris" loading="lazy">
+            </div>
+            <div class="shop-card-body">
+              <h4>BambuLab H2D Pro AMS Combo</h4>
+              <p>Drukas laukums 350×320×325 mm, 2 sprauslas. Drukāšana, daudzkrāsu drukāšana (AMS 2 Pro).</p>
+              <div class="shop-card-footer">
+                <span class="shop-price">€2782.00</span>
+                <a href="https://bratus.lv/products/bambulab-h2d-pro-ams-combo-3d-printeris" class="shop-btn">Skatīt produktu</a>
               </div>
             </div>
           </article>
