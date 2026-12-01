@@ -605,6 +605,39 @@ ul { list-style: none; }
 .cta-banner .btn { background: #fff; color: var(--accent); font-weight: 700; }
 .cta-banner .btn:hover { background: rgba(255,255,255,0.9); transform: translateY(-2px); }
 
+/* ===== EKSKURSIJA 28.–30.12. (pagaidu akcija) ===== */
+.hero-promo {
+  display: flex; flex-wrap: wrap; align-items: center; gap: .4rem 1rem;
+  background: #b8541a; color: #fff; text-decoration: none;
+  padding: .9rem 1.25rem; margin-bottom: 1.8rem; font-size: 1.08rem; line-height: 1.3;
+  transition: background .15s;
+}
+.hero-promo:hover { background: #9c4512; }
+.hero-promo b { font-weight: 700; }
+.hero-promo-cta { font-weight: 700; text-decoration: underline; text-underline-offset: 3px; }
+
+.excursion-promo {
+  display: grid; grid-template-columns: 1.1fr 1fr; background: #b8541a; color: #fff;
+}
+.excursion-text { padding: clamp(2rem, 4vw, 3.5rem); }
+.excursion-date {
+  font-family: 'Plus Jakarta Sans', sans-serif; font-weight: 800;
+  font-size: clamp(2.2rem, 5vw, 3.4rem); line-height: 1; letter-spacing: -0.02em; margin-bottom: .6rem;
+}
+.excursion-promo h2 { color: #fff; font-weight: 600; font-size: clamp(1.4rem, 2.6vw, 1.9rem); margin-bottom: 1.2rem; }
+.excursion-promo ul { list-style: none; margin-bottom: 1.2rem; }
+.excursion-promo li { padding: .3rem 0 .3rem 1.4rem; position: relative; font-size: 1.05rem; }
+.excursion-promo li::before { content: ""; position: absolute; left: 0; top: .95rem; width: .7rem; height: 2px; background: #fff; }
+.excursion-meta { font-size: .95rem; opacity: .9; margin-bottom: 1.6rem; }
+.excursion-promo .excursion-btn { background: #1f1501; color: #fff; font-weight: 700; }
+.excursion-promo .excursion-btn:hover { background: #000; transform: translateY(-1px); }
+.excursion-photo { width: 100%; height: 100%; object-fit: cover; display: block; min-height: 280px; }
+@media (max-width: 900px) {
+  .excursion-promo { grid-template-columns: 1fr; }
+  .excursion-photo { order: -1; max-height: 260px; }
+  .excursion-promo .excursion-btn { width: 100%; }
+}
+
 /* ===== RESPONSĪVS (jaunās sekcijas) ===== */
 @media (max-width: 900px) {
   .steps-grid { grid-template-columns: 1fr 1fr; }
