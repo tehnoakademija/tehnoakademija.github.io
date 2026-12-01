@@ -975,7 +975,7 @@
       if (!(c.dataset.pid in st)) return;
       const v = st[c.dataset.pid], el = c.querySelector('.shop-stock');
       const [cls, txt] = v === 'ok' ? ['ok', 'Pieejams · saņem 1 darba dienā']
-        : v ? ['wait', 'Pēc pasūtījuma · līdz ' + v + ' dienām'] : ['out', 'Nav pieejams'];
+        : ['out', 'Par pieejamību, lūdzu sazināties'];
       el.className = 'shop-stock shop-stock--' + cls; el.textContent = txt;
     });
   }).catch(() => {});
