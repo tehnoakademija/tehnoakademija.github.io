@@ -237,3 +237,28 @@ document.addEventListener('DOMContentLoaded', function () {
   });
 
 });
+
+// Ziemassvētku Bambu Lab uznirstošais logs: pēc 3 s, ne biežāk kā reizi dienā vienā pārlūkā.
+(function () {
+  var KEY = 'promoBambuShown', today = new Date().toISOString().slice(0, 10);
+  try { if (localStorage.getItem(KEY) === today) return; } catch (e) { /* bez krātuves rādām vienreiz šajā lapā */ }
+  setTimeout(function () {
+    try { localStorage.setItem(KEY, today); } catch (e) {}
+    var box = document.createElement('div');
+    box.className = 'promo-pop';
+    box.setAttribute('role', 'dialog');
+    box.setAttribute('aria-modal', 'true');
+    box.setAttribute('aria-label', 'Uzdāvini 3D printeri — Bambu Lab BRATUS.lv');
+    box.innerHTML = '<div class="promo-pop__in">' +
+      '<button type="button" class="promo-pop__x" aria-label="Aizvērt">×</button>' +
+      '<a href="https://bratus.lv/collections/bambulab" target="_blank" rel="noopener">' +
+      '<img src="/images/ziemassvetki-bambulab.webp" width="1200" height="675" ' +
+      'alt="Nezini ko dāvināt Ziemassvētkos? Uzdāvini 3D printeri — Bambu Lab pieejami BRATUS.lv"></a></div>';
+    function close() { box.remove(); document.removeEventListener('keydown', onKey); }
+    function onKey(e) { if (e.key === 'Escape') close(); }
+    box.addEventListener('click', function (e) { if (e.target === box || e.target.closest('.promo-pop__x')) close(); });
+    document.addEventListener('keydown', onKey);
+    document.body.appendChild(box);
+    box.querySelector('.promo-pop__x').focus();
+  }, 3000);
+})();
